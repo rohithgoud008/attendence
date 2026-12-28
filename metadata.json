@@ -1,0 +1,6 @@
+{
+  "name": "AttendLog",
+  "description": "Personal college attendance tracker with daily class checklists, subject targets, weekly timetable, and calendar history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
